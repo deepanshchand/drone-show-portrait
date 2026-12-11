@@ -16,5 +16,5 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 #welcome input[type=text]{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(10,10,18,.6);color:#fff;font-size:16px;text-align:center;width:min(280px,80vw)}
 #choose{background:#fff;color:#000;border:0;border-radius:999px;padding:13px 30px;font-size:16px;font-weight:600;cursor:pointer}
 #welcome small{opacity:.6}
-#busy{position:fixed;left:50%;top:max(16px,env(safe-area-inset-top));transform:translateX(-50%);padding:8px 18px;border-radius:999px;background:rgba(10,10,18,.55);font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:6}
+#busy{max-width:min(92vw,560px);text-align:center;position:fixed;left:50%;top:max(16px,env(safe-area-inset-top));transform:translateX(-50%);padding:8px 18px;border-radius:999px;background:rgba(10,10,18,.55);font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:6}
 #busy.show{opacity:.9}
